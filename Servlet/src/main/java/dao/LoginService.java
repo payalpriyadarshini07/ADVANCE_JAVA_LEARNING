@@ -15,7 +15,7 @@ public class LoginService {
             con = DriverManager.getConnection(
                     "jdbc:mysql://localhost:3306/AdvanceJava",
                     "root",
-                    "Password" // Ensure password matches your MySQL root password
+                    "Password"
             );
             System.out.println("Database Connected Successfully!");
         } catch (Exception e) {
@@ -25,8 +25,7 @@ public class LoginService {
 
     public boolean login(String regd_no, String email) {
 
-        // FIX: Changed table from 'student_data1' to 'student'
-        // FIX: Changed column from 'regno' to 'regd_no'
+
         String sql = "SELECT * FROM student WHERE regd_no = ? AND email = ?";
 
         try {

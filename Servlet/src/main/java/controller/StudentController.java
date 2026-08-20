@@ -21,7 +21,7 @@ public class StudentController extends HttpServlet {
 
         System.out.println("Register button clicked!");
 
-        // Get data from registration form
+
         int id = Integer.parseInt(req.getParameter("id"));
 
         String name = req.getParameter("name");
@@ -30,7 +30,7 @@ public class StudentController extends HttpServlet {
         String domain = req.getParameter("domain");
         String institute = req.getParameter("institute");
 
-        // Display received data in console
+
         System.out.println("ID: " + id);
         System.out.println("Name: " + name);
         System.out.println("Email: " + email);
@@ -38,7 +38,7 @@ public class StudentController extends HttpServlet {
         System.out.println("Domain: " + domain);
         System.out.println("Institute: " + institute);
 
-        // Create Student object
+
         Student student = new Student();
 
         student.setId(id);
@@ -48,18 +48,18 @@ public class StudentController extends HttpServlet {
         student.setDomain(domain);
         student.setInstitute(institute);
 
-        // Create service object
+
         StudentService service = new StudentService();
 
-        // Save student into database
+
         int result = service.register(student);
 
-        // Redirect according to result
+
         if (result > 0) {
 
             System.out.println("Registration Successful!");
 
-            // After registration → Login page
+
             resp.sendRedirect("login.html");
 
         } else {

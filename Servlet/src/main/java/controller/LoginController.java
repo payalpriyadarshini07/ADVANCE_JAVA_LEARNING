@@ -15,7 +15,7 @@ public class LoginController extends HttpServlet {
 
     @Override
     protected void doPost(HttpServletRequest req,HttpServletResponse resp)throws ServletException, IOException {
-        // Get login details
+
         String regd_no = req.getParameter("regd_no");
         String email = req.getParameter("email");
 
@@ -23,10 +23,10 @@ public class LoginController extends HttpServlet {
         System.out.println("Registration No: " + regd_no);
         System.out.println("Email: " + email);
 
-        // Create LoginService object
+
         LoginService service = new LoginService();
 
-        // Check login
+
         boolean result = service.login(regd_no, email);
 
         if (result) {
