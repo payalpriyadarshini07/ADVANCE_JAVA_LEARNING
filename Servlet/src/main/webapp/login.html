@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Login</title>
+
+    <link rel="stylesheet" type="text/css" href="css/login.css">
+
+</head>
+
+<body>
+
+<div class="login-container">
+
+    <div class="login-card">
+
+        <div class="header">
+
+            <h1>Student Login</h1>
+
+            <p>
+                Login to access your account
+            </p>
+
+        </div>
+
+
+        <form action="login" method="post">
+
+            <!-- Registration Number -->
+
+            <div class="form-group">
+
+                <label for="regd_no">
+                    Registration Number
+                </label>
+
+                <input
+                        type="text"
+                        id="regd_no"
+                        name="regd_no"
+                        placeholder="Enter registration number"
+                        required>
+
+            </div>
+
+
+            <!-- Email -->
+
+            <div class="form-group">
+
+                <label for="email">
+                    Email
+                </label>
+
+                <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter registered email"
+                        required>
+
+            </div>
+
+
+            <!-- Login Button -->
+
+            <button type="submit">
+                Login
+            </button>
+
+        </form>
+
+
+        <div class="register-link">
+
+            Don't have an account?
+
+            <a href="register.html">
+                Register Now
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

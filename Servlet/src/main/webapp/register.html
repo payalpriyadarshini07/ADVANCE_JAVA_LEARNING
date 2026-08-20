@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration</title>
+
+    <link rel="stylesheet" href="css/register.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="form-card">
+
+        <div class="header">
+
+            <h1>Student Registration</h1>
+
+            <p>
+                Enter your details to register
+            </p>
+
+        </div>
+
+
+        <form action="register" method="post">
+
+            <!-- Student ID -->
+
+            <div class="form-group">
+
+                <label for="id">
+                    Student ID
+                </label>
+
+                <input
+                        type="number"
+                        id="id"
+                        name="id"
+                        placeholder="Enter student ID"
+                        required>
+
+            </div>
+
+
+            <!-- Name -->
+
+            <div class="form-group">
+
+                <label for="name">
+                    Full Name
+                </label>
+
+                <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        required>
+
+            </div>
+
+
+            <!-- Email -->
+
+            <div class="form-group">
+
+                <label for="email">
+                    Email
+                </label>
+
+                <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required>
+
+            </div>
+
+
+            <!-- Registration Number -->
+
+            <div class="form-group">
+
+                <label for="regd_no">
+                    Registration Number
+                </label>
+
+                <input
+                        type="text"
+                        id="regd_no"
+                        name="regd_no"
+                        placeholder="Enter registration number"
+                        required>
+
+            </div>
+
+
+            <!-- Domain -->
+
+            <div class="form-group">
+
+                <label for="domain">
+                    Domain
+                </label>
+
+                <select
+                        id="domain"
+                        name="domain"
+                        required>
+
+                    <option value="">
+                        Select Domain
+                    </option>
+
+                    <option value="Java">
+                        Java
+                    </option>
+
+                    <option value="Python">
+                        Python
+                    </option>
+
+                    <option value="Web Development">
+                        Web Development
+                    </option>
+
+                    <option value="Data Science">
+                        Data Science
+                    </option>
+
+                    <option value="AI & ML">
+                        AI & ML
+                    </option>
+
+                    <option value="Cloud Computing">
+                        Cloud Computing
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Institute -->
+
+            <div class="form-group">
+
+                <label for="institute">
+                    Institute
+                </label>
+
+                <input
+                        type="text"
+                        id="institute"
+                        name="institute"
+                        placeholder="Enter your institute"
+                        required>
+
+            </div>
+
+
+            <!-- Submit -->
+
+            <button type="submit">
+                Register Student
+            </button>
+
+
+            <div class="bottom-link">
+
+                Already registered?
+
+                <a href="login.html">
+                    Login
+                </a>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
